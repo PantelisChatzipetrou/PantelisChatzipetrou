@@ -1,4 +1,4 @@
-I am Pantelis Chatzipetrou, a graduate of the Department of Informatics and Telecommunications at the National and Kapodistrian University of Athens.**
+I am Pantelis Chatzipetrou, a graduate of the **Department of Informatics and Telecommunications at the National and Kapodistrian University of Athens.**
 <br>
 Passionate about software development, I enjoy exploring new technologies, solving problems, and building projects that turn ideas into practical solutions. I am always eager to expand my knowledge, strengthen my technical skills, and grow as a software developer.
 
