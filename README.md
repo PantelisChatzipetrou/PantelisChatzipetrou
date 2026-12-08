@@ -43,6 +43,13 @@ Deeply interested in exploring the world of programming, learning new concepts, 
         <img src="https://img.shields.io/badge/View_Repo-%2388C0D0?style=for-the-badge" alt="View Repo">
       </a>
     </td>
+    <td width=400px align="center">
+      <b>Interprocess-communication-c</b><br><br>
+      <a href="https://github.com/PantelisChatzipetrou/interprocess-communication-c.git" target="_blank">
+        <img src="https://img.shields.io/badge/View_Repo-%2388C0D0?style=for-the-badge" alt="View Repo">
+      </a>
+    </td>
+    
   </tr>
 </table>
 
