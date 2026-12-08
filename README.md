@@ -1,6 +1,6 @@
-I am Pantelis Chatzipetrou, an undergraduate student at the **Department of Informatics and Telecommunications, National and Kapodistrian University of Athens.**
+I am Pantelis Chatzipetrou, a graduate of the Department of Informatics and Telecommunications at the National and Kapodistrian University of Athens.**
 <br>
-Deeply interested in exploring the world of programming, learning new concepts, and continuously improving myself as a developer.
+Passionate about software development, I enjoy exploring new technologies, solving problems, and building projects that turn ideas into practical solutions. I am always eager to expand my knowledge, strengthen my technical skills, and grow as a software developer.
 
 ### Languages 
 ![C](https://img.shields.io/badge/-C-00599C?style=for-the-badge&logo=c&logoColor=white)
